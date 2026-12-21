@@ -10,7 +10,7 @@ import static io.restassured.RestAssured.given;
 
 public class UserSteps {
 
-    @Step("Создание курьера")
+    @Step("Создание пользователя")
     public static Response createUser(UserModel user) {
         return given()
                 .log().all()
