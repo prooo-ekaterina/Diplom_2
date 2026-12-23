@@ -67,7 +67,8 @@ public class LoginUserTest extends BaseApiTest {
                 .then()
                 .log().all()
                 .statusCode(SC_UNAUTHORIZED)
-                .body("success", equalTo(false));
+                .body("success", equalTo(false))
+                .body("message", equalTo("email or password are incorrect"));
     }
 
 }
